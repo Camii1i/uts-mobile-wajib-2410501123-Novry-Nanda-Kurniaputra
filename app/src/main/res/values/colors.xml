@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#FF6B35</color>
+    <color name="primary_variant">#F7931E</color>
+    <color name="primary_light">#FFAB91</color>
+
+    <!-- Secondary Colors -->
+    <color name="secondary">#4CAF50</color>
+    <color name="secondary_variant">#45A049</color>
+
+    <!-- Background -->
+    <color name="background">#FFF8F0</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#FFF3E0</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_surface">#1A1A1A</color>
+
+    <!-- Accent -->
+    <color name="accent_purple">#9C27B0</color>
+    <color name="purple_200">#E1BEE7</color>
+
+    <!-- Status Bar & App Bar -->
+    <color name="status_bar">#FF6B35</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
